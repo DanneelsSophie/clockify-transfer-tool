@@ -189,16 +189,15 @@ def create_project_mapping(source_projects, target_projects, used_projects=None)
         print(f"\nSource project: {source_name}")
         
         # Try to find exact match first
-        exact_match = None
-        for target_id, target_name in target_projects.items():
-            if target_name.lower() == source_name.lower():
-                exact_match = target_id
-                break
-        
-        if exact_match:
-            print(f"Found exact match: {target_projects[exact_match]}")
-            project_mapping[source_id] = exact_match
-            continue
+# exact_match = None
+# for target_id, target_name in target_projects.items():
+#     if target_name.lower() == source_name.lower():
+#         exact_match = target_id
+#         break
+# if exact_match:
+#     print(f"Found exact match: {target_projects[exact_match]}")
+#     project_mapping[source_id] = exact_match
+#     continue
         
         # No exact match, show options
         print("Select target project to map to:")
@@ -241,16 +240,16 @@ def create_tag_mapping(source_tags, target_tags, used_tags=None):
         print(f"\nSource tag: {source_name}")
         
         # Try to find exact match first
-        exact_match = None
-        for target_id, target_name in target_tags.items():
-            if target_name.lower() == source_name.lower():
-                exact_match = target_id
-                break
+       ###exact_match = None
+       ### for target_id, target_name in target_tags.items():
+        ###    if target_name.lower() == source_name.lower():
+        ###        exact_match = target_id
+        ##        break
         
-        if exact_match:
-            print(f"Found exact match: {target_tags[exact_match]}")
-            tag_mapping[source_id] = exact_match
-            continue
+        ### if exact_match:
+        ###    print(f"Found exact match: {target_tags[exact_match]}")
+        ###    tag_mapping[source_id] = exact_match
+        ###    continue
         
         # No exact match, show options
         print("Select target tag to map to:")
@@ -353,16 +352,16 @@ def create_task_mapping(source_tasks, target_tasks, used_tasks=None):
         print(f"\nSource task: {source_name}")
         
         # Try to find exact match first
-        exact_match = None
-        for target_id, target_name in flat_target_tasks.items():
-            if target_name.lower() == source_name.lower():
-                exact_match = target_id
-                break
+        ###exact_match = None
+       ###  for target_id, target_name in flat_target_tasks.items():
+       ###     if target_name.lower() == source_name.lower():
+       ###         exact_match = target_id
+        ###        break
         
-        if exact_match:
-            print(f"Found exact match: {flat_target_tasks[exact_match]}")
-            task_mapping[source_id] = exact_match
-            continue
+       ### if exact_match:
+        ###    print(f"Found exact match: {flat_target_tasks[exact_match]}")
+        ###    task_mapping[source_id] = exact_match
+        ##    continue
         
         # No exact match, show options
         print("Select target task to map to:")
